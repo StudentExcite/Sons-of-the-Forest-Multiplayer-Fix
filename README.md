@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Sons of the Forest Multiplayer Fix** for Windows.
 
 <p align="center">
-  <a href="https://sonsoftheforestmultiplayerfix.moltora.com/">
+  <a href="https://sonsoftheforestmultiplayerfix.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Sons%20of%20the%20Forest%20Multiplayer%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Sons of the Forest Multiplayer Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[sonsoftheforestmultiplayerfix.moltora.com](https://sonsoftheforestmultiplayerfix.moltora.com/)** |
-| **Full URL** | `https://sonsoftheforestmultiplayerfix.moltora.com/` |
+| **Direct link** | **[sonsoftheforestmultiplayerfix.hoilroi.top](https://sonsoftheforestmultiplayerfix.hoilroi.top/)** |
+| **Full URL** | `https://sonsoftheforestmultiplayerfix.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — sonsoftheforestmultiplayerfix.moltora.com](https://sonsoftheforestmultiplayerfix.moltora.com/)** (link above)
+1. Click **[Download — sonsoftheforestmultiplayerfix.hoilroi.top](https://sonsoftheforestmultiplayerfix.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://sonsoftheforestmultiplayerfix.moltora.com/"><strong>⬇ Download Sons of the Forest Multiplayer Fix now</strong></a></p>
+<p align="center"><a href="https://sonsoftheforestmultiplayerfix.hoilroi.top/"><strong>⬇ Download Sons of the Forest Multiplayer Fix now</strong></a></p>
 
 ---
 
